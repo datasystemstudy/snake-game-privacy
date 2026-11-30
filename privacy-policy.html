@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Snake Game</title>
+  <style>
+    :root {
+      --primary: #1b7f46;
+      --primary-light: #e8f5ee;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      padding: 16px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 28px 22px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      opacity: 0.92;
+    }
+
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .lang-btn {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: #ffffff;
+      color: var(--primary);
+    }
+
+    main {
+      padding: 24px 22px;
+    }
+
+    .meta {
+      background: var(--primary-light);
+      border-left: 4px solid var(--primary);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 22px;
+    }
+
+    .placeholder-box {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      margin: 14px 0;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      color: var(--primary);
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--primary);
+      word-break: break-word;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: #f9fafb;
+      padding: 16px 22px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      body {
+        padding: 32px 20px;
+      }
+      header {
+        padding: 34px 32px;
+      }
+      main {
+        padding: 30px 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Política de Privacidad</h1>
+      <p>Aplicación: <strong>Snake Game</strong></p>
+      <div class="lang-bar">
+        <button class="lang-btn active" id="btn-es" onclick="setLang('es')">Español</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main id="content-es">
+      <div class="meta">
+        <strong>Aplicación:</strong> Snake Game<br>
+        <strong>Última actualización:</strong> 30 de noviembre de 2026<br>
+        <strong>Desarrollador:</strong> [COMPLETAR: Nombre del desarrollador o estudio]
+      </div>
+
+      <h2>1. Información general</h2>
+      <p>
+        Esta Política de Privacidad describe cómo se trata la información cuando utilizas la aplicación móvil
+        <strong>Snake Game</strong>. Valoramos tu privacidad y procuramos ofrecer una experiencia transparente y segura.
+      </p>
+
+      <h2>2. Qué datos pueden recopilarse</h2>
+      <p>
+        <strong>Snake Game</strong> no requiere registro ni creación de cuentas, y no recopila directamente datos personales como tu nombre, dirección postal o número de teléfono.
+      </p>
+      <p>Sin embargo, pueden procesarse los siguientes tipos de datos:</p>
+      <ul>
+        <li>
+          <strong>Datos locales del juego (en tu dispositivo):</strong> puntuaciones máximas, progreso de niveles, preferencias de sonido, vibración e idioma. Estos datos permanecen almacenados únicamente en tu teléfono.
+        </li>
+        <li>
+          <strong>Datos recopilados por terceros (Google AdMob):</strong> para mostrar publicidad, el SDK de Google AdMob puede recopilar de forma automática identificadores técnicos del dispositivo (como el ID de publicidad de Android), dirección IP aproximada, información básica del dispositivo (modelo, sistema operativo), datos de diagnóstico y métricas de interacción o visualización de anuncios.
+        </li>
+      </ul>
+
+      <h2>3. Para qué se utilizan los datos</h2>
+      <ul>
+        <li>Guardar tu progreso y preferencias de juego localmente en el dispositivo.</li>
+        <li>Mostrar anuncios mediante <strong>Google AdMob</strong> (banners, anuncios intersticiales y anuncios recompensados opcionales) para mantener la aplicación gratuita.</li>
+        <li>Medir el rendimiento de los anuncios, limitar su frecuencia y prevenir fraude o actividad no válida.</li>
+      </ul>
+
+      <h2>4. Publicidad con Google AdMob</h2>
+      <p>
+        <strong>Snake Game</strong> utiliza <strong>Google AdMob</strong> (un servicio de publicidad proporcionado por Google LLC) para mostrar anuncios dentro de la aplicación.
+      </p>
+      <p>
+        Google puede utilizar identificadores de publicidad y cookies o tecnologías equivalentes para ofrecer anuncios personalizados o no personalizados según tu configuración y región. Puedes consultar cómo Google gestiona la información en su política oficial:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        y en <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>.
+      </p>
+      <p>
+        Puedes restablecer o limitar el uso de tu ID de publicidad en cualquier momento desde los ajustes de tu teléfono Android en:
+        <strong>Ajustes &rarr; Google &rarr; Anuncios</strong>.
+      </p>
+
+      <h2>5. Cómo se protegen los datos</h2>
+      <ul>
+        <li>El progreso del juego se guarda únicamente de forma local en el almacenamiento interno privado de la aplicación en tu dispositivo.</li>
+        <li>Las comunicaciones realizadas por el SDK de Google AdMob se transmiten cifradas mediante protocolo seguro <strong>HTTPS/TLS</strong>.</li>
+        <li>No vendemos ni cedemos datos personales a terceros.</li>
+      </ul>
+
+      <h2>6. Conservación y eliminación de datos</h2>
+      <p>
+        Puedes eliminar en cualquier momento los datos locales de <strong>Snake Game</strong> desinstalando la aplicación o borrando su almacenamiento desde
+        <strong>Ajustes &rarr; Aplicaciones &rarr; Snake Game &rarr; Almacenamiento &rarr; Borrar datos</strong>.
+      </p>
+
+      <h2>7. Privacidad de menores</h2>
+      <p>
+        <strong>Snake Game</strong> no recopila intencionadamente información personal de menores de edad. Si eres padre, madre o tutor y consideras que se ha recopilado algún dato de forma indebida, contáctanos para revisarlo y eliminarlo.
+      </p>
+
+      <h2>8. Cambios en esta política</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad ocasionalmente. Cualquier cambio se publicará en esta misma página junto con la fecha de actualización.
+      </p>
+
+      <h2>9. Contacto</h2>
+      <div class="placeholder-box">
+        <strong>Datos del desarrollador (completar antes de publicar si aún faltan):</strong><br>
+        Responsable / Desarrollador: [COMPLETAR: Tu nombre o nombre del estudio]<br>
+        Correo de contacto: [COMPLETAR: tu-correo@ejemplo.com]<br>
+        País / Ciudad (opcional): [COMPLETAR: País o ciudad]
+      </div>
+    </main>
+
+    <main id="content-en" class="hidden">
+      <div class="meta">
+        <strong>Application:</strong> Snake Game<br>
+        <strong>Last updated:</strong> November 30, 2026<br>
+        <strong>Developer:</strong> [COMPLETE: Developer or studio name]
+      </div>
+
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how information is handled when you use the mobile application
+        <strong>Snake Game</strong>.
+      </p>
+
+      <h2>2. Types of Data Collected</h2>
+      <p>
+        <strong>Snake Game</strong> does not require account registration and does not directly collect personal information such as your name, address, or phone number.
+      </p>
+      <ul>
+        <li>
+          <strong>Local gameplay data (on-device):</strong> high scores, level progress, sound, vibration, and language settings stored strictly on your device.
+        </li>
+        <li>
+          <strong>Third-party data (Google AdMob):</strong> to serve ads, the Google AdMob SDK may automatically collect technical identifiers (such as the Android Advertising ID), approximate IP-based location, device information, crash/diagnostic logs, and ad interaction metrics.
+        </li>
+      </ul>
+
+      <h2>3. How Data Is Used</h2>
+      <ul>
+        <li>To save your game progress and preferences locally on your device.</li>
+        <li>To display ads via <strong>Google AdMob</strong> (banner, interstitial, and optional rewarded ads) so the game remains free to play.</li>
+        <li>To measure ad delivery, prevent fraud, and improve stability.</li>
+      </ul>
+
+      <h2>4. Advertising (Google AdMob)</h2>
+      <p>
+        <strong>Snake Game</strong> uses <strong>Google AdMob</strong> (provided by Google LLC). Learn more about how Google uses data at:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
+      </p>
+      <p>
+        You can reset or limit your Advertising ID at any time in Android:
+        <strong>Settings &rarr; Google &rarr; Ads</strong>.
+      </p>
+
+      <h2>5. Data Protection</h2>
+      <ul>
+        <li>Game data is stored locally in private app storage on your device.</li>
+        <li>Network traffic from the Google AdMob SDK is encrypted in transit using <strong>HTTPS/TLS</strong>.</li>
+        <li>We do not sell personal user data.</li>
+      </ul>
+
+      <h2>6. Data Deletion</h2>
+      <p>
+        You can delete all local app data at any time by uninstalling <strong>Snake Game</strong> or clearing app storage in Android Settings.
+      </p>
+
+      <h2>7. Contact</h2>
+      <div class="placeholder-box">
+        <strong>Developer details (fill in before publishing):</strong><br>
+        Developer: [COMPLETE: Your name or studio name]<br>
+        Contact email: [COMPLETE: your-email@example.com]<br>
+        Location (optional): [COMPLETE: Country or city]
+      </div>
+    </main>
+
+    <footer>
+      Snake Game &mdash; Política de Privacidad / Privacy Policy
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var es = document.getElementById("content-es");
+      var en = document.getElementById("content-en");
+      var btnEs = document.getElementById("btn-es");
+      var btnEn = document.getElementById("btn-en");
+      if (lang === "en") {
+        es.classList.add("hidden");
+        en.classList.remove("hidden");
+        btnEn.classList.add("active");
+        btnEs.classList.remove("active");
+      } else {
+        en.classList.add("hidden");
+        es.classList.remove("hidden");
+        btnEs.classList.add("active");
+        btnEn.classList.remove("active");
+      }
+    }
+  </script>
+</body>
+</html>
